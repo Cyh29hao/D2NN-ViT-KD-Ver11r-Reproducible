@@ -1,0 +1,12 @@
+{
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.04469633102417,
+      "train_acc": 0.0,
+      "test_loss": 3.081984281539917,
+      "test_acc": 0.0
+    }
+  ],
+  "best_test_acc": 0.0
+}

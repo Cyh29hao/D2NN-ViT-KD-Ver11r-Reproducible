@@ -1,0 +1,27 @@
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# External datasets and downloaded assets
+data/cifar10/cifar-10-batches-py/
+data/cifar10/cifar-10-python.tar.gz
+data/MNIST/raw/*.gz
+weights/**/*.pth
+weights/**/*.pt
+
+# Generated training outputs
+results_ver11r/checkpoints/
+results_ver11r/logs/
+results_ver11r/figures/
+results_*/checkpoints/
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

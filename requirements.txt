@@ -1,0 +1,9 @@
+# Tested target: Python 3.9-3.12
+# For GPU servers, install the CUDA-specific torch/torchvision wheels recommended by that platform.
+torch
+torchvision
+numpy
+matplotlib
+tqdm
+ipykernel
+jupyter

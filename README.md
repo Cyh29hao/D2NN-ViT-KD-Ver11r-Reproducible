@@ -22,6 +22,14 @@
 
 > Snapshot: 2026-07-05, UTC+8. This repository publishes the clean Ver11r reproducible package selected from `diffraction backbone / 第一阶段成果总结`. Large datasets, model weights, and generated checkpoints are intentionally not committed.
 
+## Which repository should I use? / 仓库选择
+
+- **Start here** for reproduction: source, documented asset preparation, smoke checks, and training procedure.
+- [D2NN-ViT-KD-final](https://github.com/Cyh29hao/D2NN-ViT-KD-final) preserves the older full asset snapshot. It is not required for the normal setup below.
+- [Early research practices](https://github.com/Cyh29hao/My-own-D2NN-Research-Practices) records the earlier ViT/D2NN and distillation experiments.
+
+新读者优先使用本仓库，不需要下载早期大体积归档。历史约 67% 的结果属于 v11 验证记录；本仓库的 CPU 诊断不是该准确率的独立复现。
+
 ## Project Map
 
 ```mermaid
